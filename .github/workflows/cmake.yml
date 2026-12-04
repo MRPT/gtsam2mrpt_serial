@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        distro: [ humble, jazzy, kilted, lyrical, rolling ]
+        distro: [ humble, jazzy, lyrical, rolling ]
 
     defaults:
       run:
