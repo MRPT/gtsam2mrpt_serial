@@ -31,6 +31,7 @@ mola_add_library(
     mrpt::mrpt_poses
   CMAKE_DEPENDENCIES
     mola_common
+    GTSAM
     mrpt_serialization
     mrpt_io
     mrpt_math
